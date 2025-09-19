@@ -1,0 +1,8 @@
+#!/bin/bash
+
+function build_exe() {
+    cmake -B build -S .
+    cmake --build build
+}
+
+"$@"
